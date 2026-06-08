@@ -8,13 +8,13 @@ const AboutMe = () => {
             
                 <div className='my-[40px] md:my-[60px]'>
                     {/* profile-pic */}
-                    <motion.div
+                    {/* <motion.div
                         initial={{ opacity: 0, y: 50 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5 }}
                         className='opacity-60 flex items-center justify-center'>
                         <img className='w-[80px] h-[80px] md:w-[100px] md:h-[100px] rounded-full' src='https://plus.unsplash.com/premium_photo-1671829480432-9b0f10d869ef?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGFic3RyYWN0JTIwYmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D' alt=''></img>
-                    </motion.div>
+                    </motion.div> */}
                     {/* text */}
                     <motion.div
                         initial={{ opacity: 0, y: 50 }}
@@ -67,7 +67,7 @@ const AboutMe = () => {
                             initial={{ opacity: 0, y: 200 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5 }}
-                            className='leading-7 bg-zinc-900 border border-zinc-800 p-6 md:p-12 text-zinc-300 tracking-wider text-[15px]'>
+                            className='leading-7 bg-zinc-900 border border-zinc-800 hover:border-zinc-500 transition-all duration-300 delay-100 p-6 md:p-12 text-zinc-300 tracking-wider text-[15px]'>
                             <p className='text-center'>My journey into technology began with curiosity about how websites and digital products are built.
 
                                 Coming from a<span className='text-[#4F9CF9] font-mono'> Mathematics</span>  background, I developed strong logical reasoning and problem-solving skills, which naturally led me toward programming and web development.
@@ -171,7 +171,7 @@ const AboutMe = () => {
                     initial={{ opacity: 0, y: 100 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5 }}
-                    className='bg-zinc-700 p-10 text-center shadow-lg shadow-zinc-600 tracking-wider'><p>Previous Experience
+                    className='bg-zinc-700 p-10 text-center  tracking-wider shadow-2xl shadow-black duration-300 delay-150'><p>Previous Experience
 
                         Worked in <i className='text-[#4F9CF9]'>Stay Future Buildcon Privated Limited </i> where I developed communication, adaptability, and problem-solving skills.
 

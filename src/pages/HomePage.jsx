@@ -8,6 +8,8 @@ import WhatIDo from '../components/WhatIDo'
 import Skills from '../components/Skills'
 import LearningJourney from '../components/LearningJourney'
 
+
+
 const Portfolio = () => {
 
     return (
@@ -24,7 +26,7 @@ const Portfolio = () => {
 
                 {/* My-learning-jouney */}
                 <LearningJourney />
-           
+
         </div>
     )
 }

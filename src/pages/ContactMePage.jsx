@@ -1,10 +1,11 @@
 import React from 'react'
 import { motion } from 'framer-motion'
+import SubmitNowButton from '../components/SubmitNowButton'
 
 
 const ContactMe = () => {
     return (
-        <div className='bg-[#1f1e1e] text-[#e7e0e0] ubuntu-font overflow-hidden p-[10px] md:p-[25px] pb-[50px]! md:pb-[100px]!'>
+        <div className='bg-[#1f1e1e] text-[#e7e0e0] ubuntu-font overflow-hidden '>
             
                 <div className='my-[50px] md:my-[120px]'>
                     {/* text */}
@@ -36,7 +37,8 @@ const ContactMe = () => {
                         </div>
                         {/* button */}
                         <div className='flex flex-col gap-7 md:flex-row md:gap-0 items-center justify-evenly'>
-                            <button className='text-[#e7e0e0] bg-[#4f9bf99c] px-4 py-2 shadow-2xl cursor-pointer hover:shadow-2xl'>Submit Now</button>
+                            {/* <button className='text-[#e7e0e0] bg-[#4f9bf99c] px-4 py-2 shadow-2xl cursor-pointer hover:shadow-2xl'>Submit Now</button> */}
+                            <SubmitNowButton/>
                         </div>
                     </motion.div>
                 </div>

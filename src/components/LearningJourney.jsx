@@ -51,7 +51,7 @@ const LearningJourney = () => {
                     initial={{ opacity: 0, x: -100 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.5, delay: 0.5 }}
-                    className='px-5 md:px-14 py-4 bg-[#363434]'>
+                    className='px-5 md:px-14 py-4 bg-[#363434] hover:shadow-2xl hover:shadow-black duration-300 delay-150'>
                     <div className='text-[25px] font-medium text-[#4F9CF9] text-center pb-[10px]'><p>Currently Exploring</p></div>
                     <div className='tracking-wider flex flex-col gap-3'>
                         <p>Framer Motion</p>
@@ -64,7 +64,7 @@ const LearningJourney = () => {
                     initial={{ opacity: 0, x: 100 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.5, delay: 0.5 }}
-                    className='px-5 md:px-14 py-4 bg-[#363434]'>
+                    className='px-5 md:px-14 py-4 bg-[#363434] hover:shadow-2xl hover:shadow-black duration-300 delay-150'>
                     <div className='text-[25px] font-medium text-[#4F9CF9] text-center pb-[10px]'><p>Future Goals</p></div>
                     <div className='tracking-wider flex flex-col gap-3'>
                         <p>MERN Stack Development</p>

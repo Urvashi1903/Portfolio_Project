@@ -19,7 +19,7 @@ const Skills = () => {
                     initial={{ opacity: 0, x: -100 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.5, delay: 0.5 }}
-                    className='w-full md:w-[50%] lg:w-[30%] h-auto md:h-[180px] lg:h-[200px] bg-[#363434] py-5 md:py-1 px-3 rounded-2xl'>
+                    className='w-full md:w-[50%] lg:w-[30%] h-auto md:h-[180px] lg:h-[200px] bg-[#363434] py-5 md:py-1 px-3 rounded-2xl hover:shadow-2xl hover:shadow-black duration-300 delay-150'>
                     <div className='text-[20px] text-center text-[#4F9CF9] mb-4'><p>Frontend</p></div>
                     {/* tags */}
                     <div className='flex items-center justify-center flex-wrap gap-2'>
@@ -55,7 +55,7 @@ const Skills = () => {
                     initial={{ opacity: 0, x: 100 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.5, delay: 0.5 }}
-                    className='w-full md:w-[50%] lg:w-[30%] h-auto md:h-[180px] lg:h-[200px] bg-[#363434] py-5 md:py-1 px-3 rounded-2xl'>
+                    className='w-full md:w-[50%] lg:w-[30%] h-auto md:h-[180px] lg:h-[200px] bg-[#363434] py-5 md:py-1 px-3 rounded-2xl hover:shadow-2xl hover:shadow-black duration-300 delay-150'>
                     <div className='text-[20px] text-center text-[#4F9CF9] mb-4'><p>Tools</p></div>
                     {/* tags */}
                     <div className='flex items-center justify-center flex-wrap gap-2'>
