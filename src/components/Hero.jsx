@@ -16,10 +16,10 @@ const Hero = () => {
                         transition={{ duration: 0.5 }}
                         className='flex flex-col gap-5 md:gap-10'>
                         <div className='flex flex-col gap-5'>
-                            <p className='text-[25px] tracking-wider'>Hello, I'm Urvashi Prajapat</p>
+                            <p className=' text-[20px] md:text-[25px] tracking-wider'>Hello, I'm Urvashi Prajapat</p>
                             {/* <p className='text-[60px] text-[#F5F5F5] font-medium leading-12'>MERN Stack <br />Developer</p> */}
                             <BlurText/>
-                            <p className='text-[25px] tracking-wider'>based in Jaipur</p>
+                            <p className='text-[20px] md:text-[25px] tracking-wider'>based in Jaipur</p>
                         </div>
                         <div className='text-sm flex gap-7'>
                             {/* <button className='  text-[#e7e0e0] bg-[#4F9CF9] px-5 py-1 hover:shadow-2xl cursor-pointer'><a href='/resume.pdf' download='Uravshi_Prajapat_Resume.pdf'>Download <br />Resume</a></button>

@@ -83,7 +83,7 @@ const BlurText = ({
 
         return (
           <motion.span
-            className="inline-block will-change-[transform,filter,opacity] text-[60px] text-[#F5F5F5] font-medium leading-12"
+            className="inline-block will-change-[transform,filter,opacity] text-[40px] md:text-[60px] text-[#F5F5F5] font-medium leading-12 flex flex-wrap"
             key={index}
             initial={fromSnapshot}
             whileInView={inView ? animateKeyframes : fromSnapshot}
